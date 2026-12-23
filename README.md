@@ -2,21 +2,16 @@
 
 **Mohamed Shaban** — also known as **MITTO**
 
-I'm a well-known Egyptian Arab developer.
+I'm a Egyptian Arab developer.
 
 ---
-
-Passionate about building clean, useful software and sharing knowledge with the developer community.
-
-- Currently working on open-source projects
-- Always learning and exploring new technologies
-- Ask me about anything tech-related
-- Reach me on GitHub
+Exploding,
+vulnerability searching,
+memory injection, 
+kernel injection
 
 **Tech Stack:**
 
-C, C++, C#
+C, C++, C# , Lua ,luau
 
----
 
-"Code is like humor. When you have to explain it, it's bad." — Cory House
